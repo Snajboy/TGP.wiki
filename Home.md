@@ -1,0 +1,6 @@
+# GéProStock
+## Introduction
+This application written in VB.net is (...will be) the result of a collaborative work between project management and VB.net classes. It will help manage stores' stocks of goods to sell as well as orders and a few statistics about sales and orders.
+## Work Plan
+1. ...
+1. ...

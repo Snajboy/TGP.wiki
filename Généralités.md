@@ -8,10 +8,10 @@ Elle donne aussi la possibilité d'obtenir un certain nombre de statistiques vis
 1. Analyse
     1. Choisir un nom pour l'application - **OK**
     1. Etablir les besoins du client (fictif) - **En Cours**
-    1. Création wireframe UI - **KO**
-    1. Structure données - **KO**
-        1. Analyse des données - **KO**
-        1. Création des "tables" de données - **KO**
+    1. Création d'un wireframe de l'UI finale - **KO**
+    1. Définition de la structure des données - **KO**
+        1. Analyse des données existantes (fiches produit/stock, bon commande, ...) - **KO**
+        1. Mise en place des "tables" de données - **KO**
 1. Développement - **KO**
     1. Mise en place du SGV - **Pseudo-OK**
     1. Implémentation de l'UI - **KO**

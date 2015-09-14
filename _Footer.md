@@ -1,0 +1,1 @@
+Cette application, en tant que projet de cours, est open source (Licence [GPLv3](http://www.gnu.org/licenses/gpl-3.0.html)). Seuls les initiateurs du projet son toutefois autorisés à push et commit, en particulier sur la branche maitre et les leurs.
